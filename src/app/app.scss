@@ -22,11 +22,13 @@ header {
   text-align: center;
   margin-bottom: 2rem;
 }
+
 header h1 {
   margin: 0;
   color: #2d6cdf;
   font-size: 2rem;
 }
+
 header p {
   color: #666;
   margin-top: 0.4rem;
@@ -34,6 +36,8 @@ header p {
 
 /* ===== Form ===== */
 .note-form {
+  align-items: center;
+  text-align: center;
   background: #f8fafc;
   border-radius: 12px;
   padding: 1.5rem;
@@ -49,7 +53,7 @@ header p {
 
 .note-form input,
 .note-form textarea {
-  width: 96%;
+  width: 95%;
   padding: 1rem;
   border-radius: 8px;
   border: 1px solid #ccc;
@@ -101,7 +105,7 @@ header p {
 
 /* ===== Search ===== */
 .search {
-  width:96% ;
+  width: 95%;
   padding: 1rem;
   border: 1px solid #ccc;
   border-radius: 8px;
@@ -193,6 +197,12 @@ header p {
 
   .note-form {
     padding: 1rem;
+  }
+
+  .note-form input,
+  .note-form textarea,
+  .search {
+    width: 90%;
   }
 
   .note-card {
